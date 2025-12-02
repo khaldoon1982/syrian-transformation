@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Support Bel Gits Foundation's humanitarian work. Make a secure donation today and transform lives.">
+    <title>Donate Now | Bel Gits Foundation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/bel-gits.css">
+    <style>
+        .donation-form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+        }
+
+        .amount-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .amount-btn {
+            padding: 1.5rem 1rem;
+            border: 2px solid #E5E7EB;
+            background: white;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .amount-btn:hover {
+            border-color: #06B6D4;
+            background: #F0FDFF;
+        }
+
+        .amount-btn.active {
+            border-color: #F97316;
+            background: #FFF7ED;
+        }
+
+        .amount-value {
+            display: block;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1E3A8A;
+            margin-bottom: 0.5rem;
+        }
+
+        .amount-impact {
+            display: block;
+            font-size: 0.75rem;
+            color: #64748B;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .payment-method {
+            flex: 1;
+            padding: 1rem;
+            border: 2px solid #E5E7EB;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .payment-method:hover,
+        .payment-method.active {
+            border-color: #F97316;
+            background: #FFF7ED;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            padding: 2rem;
+            background: #F9FAFB;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #475569;
+            font-size: 0.875rem;
+        }
+
+        .impact-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .impact-item {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #06B6D4 0%, #67E8F9 100%);
+            border-radius: 16px;
+            color: white;
+        }
+
+        .impact-number {
+            font-size: 3rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="bel-gits-home.html" class="navbar-brand">
+                <svg class="navbar-logo" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#1E3A8A;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="25" cy="25" r="23" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                    <path d="M 25 15 L 20 25 L 25 30 L 30 25 Z" fill="url(#logoGradient)"/>
+                    <circle cx="25" cy="25" r="8" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                </svg>
+                <span>Bel Gits Foundation</span>
+            </a>
+
+            <ul class="navbar-menu">
+                <li><a href="bel-gits-home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="reports.html">Transparency</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="donate.html" class="btn btn-primary navbar-cta">Donate Now</a>
+
+            <button class="navbar-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="bel-gits-home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="reports.html">Transparency</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="donate.html" class="btn btn-primary btn-block">Donate Now</a></li>
+        </ul>
+    </div>
+
+    <main id="main-content">
+        <!-- Page Hero -->
+        <section class="hero" style="min-height: 50vh; padding-top: 160px; padding-bottom: 80px;">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-badge">Make a Difference</span>
+                    <h1 class="hero-title">Your Donation Saves Lives</h1>
+                    <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">
+                        Every contribution directly supports families in crisis. 98% of your donation goes straight to programs.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section style="padding: 4rem 0; background: #F9FAFB;">
+            <div class="container">
+                <div class="impact-showcase">
+                    <div class="impact-item">
+                        <span class="impact-number">$50</span>
+                        <p style="margin: 0;">Feeds a family of 5 for one week</p>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-number">$100</span>
+                        <p style="margin: 0;">Education supplies for 10 children</p>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-number">$250</span>
+                        <p style="margin: 0;">Medical care for 25 patients</p>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-number">$500</span>
+                        <p style="margin: 0;">Clean water for 100 people</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Donation Form -->
+        <section style="padding: 5rem 0;">
+            <div class="container">
+                <div class="donation-form-container">
+                    <h2 style="text-align: center; margin-bottom: 2rem; color: #1E3A8A;">Choose Your Donation Amount</h2>
+
+                    <form id="donation-form" action="#" method="POST">
+                        <!-- Donation Type -->
+                        <div class="form-group">
+                            <div class="payment-methods">
+                                <div class="payment-method active">
+                                    <input type="radio" name="donation-type" value="one-time" checked style="margin-right: 0.5rem;">
+                                    <strong>One-Time</strong>
+                                </div>
+                                <div class="payment-method">
+                                    <input type="radio" name="donation-type" value="monthly" style="margin-right: 0.5rem;">
+                                    <strong>Monthly</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Amount Selection -->
+                        <div class="form-group">
+                            <label class="form-label">Select Amount (USD)</label>
+                            <div class="amount-buttons">
+                                <div class="amount-btn donation-amount-btn" data-amount="50">
+                                    <span class="amount-value">$50</span>
+                                    <span class="amount-impact">Food for family</span>
+                                </div>
+                                <div class="amount-btn donation-amount-btn" data-amount="100">
+                                    <span class="amount-value">$100</span>
+                                    <span class="amount-impact">Education supplies</span>
+                                </div>
+                                <div class="amount-btn donation-amount-btn active" data-amount="250">
+                                    <span class="amount-value">$250</span>
+                                    <span class="amount-impact">Medical care</span>
+                                </div>
+                                <div class="amount-btn donation-amount-btn" data-amount="500">
+                                    <span class="amount-value">$500</span>
+                                    <span class="amount-impact">Clean water</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Custom Amount -->
+                        <div class="form-group">
+                            <label class="form-label" for="custom-amount">Or Enter Custom Amount</label>
+                            <input type="number" id="custom-amount" name="custom-amount" class="form-input"
+                                   placeholder="Enter amount" min="1" step="1">
+                        </div>
+
+                        <!-- Personal Information -->
+                        <h3 style="margin: 2rem 0 1rem; color: #1E3A8A;">Your Information</h3>
+
+                        <div class="form-group">
+                            <label class="form-label" for="full-name">Full Name *</label>
+                            <input type="text" id="full-name" name="full-name" class="form-input"
+                                   placeholder="John Smith" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                   placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number (Optional)</label>
+                            <input type="tel" id="phone" name="phone" class="form-input"
+                                   placeholder="+1 (234) 567-8900">
+                        </div>
+
+                        <!-- Payment Method -->
+                        <h3 style="margin: 2rem 0 1rem; color: #1E3A8A;">Payment Method</h3>
+
+                        <div class="payment-methods">
+                            <div class="payment-method active">
+                                <svg width="40" height="30" viewBox="0 0 40 30" fill="#1E3A8A">
+                                    <rect x="2" y="8" width="36" height="22" rx="3" stroke="#1E3A8A" stroke-width="2" fill="none"/>
+                                    <rect x="2" y="13" width="36" height="6" fill="#1E3A8A"/>
+                                </svg>
+                                <div style="margin-top: 0.5rem; font-weight: 600;">Credit Card</div>
+                            </div>
+                            <div class="payment-method">
+                                <svg width="40" height="30" viewBox="0 0 40 30" fill="#1E3A8A">
+                                    <path d="M 20 10 L 10 20 L 20 25 L 30 20 Z" fill="#1E3A8A"/>
+                                </svg>
+                                <div style="margin-top: 0.5rem; font-weight: 600;">PayPal</div>
+                            </div>
+                            <div class="payment-method">
+                                <svg width="40" height="30" viewBox="0 0 40 30" fill="#1E3A8A">
+                                    <rect x="8" y="8" width="24" height="18" rx="2" stroke="#1E3A8A" stroke-width="2" fill="none"/>
+                                    <path d="M 12 12 L 28 12" stroke="#1E3A8A" stroke-width="2"/>
+                                    <path d="M 12 16 L 24 16" stroke="#1E3A8A" stroke-width="2"/>
+                                    <path d="M 12 20 L 20 20" stroke="#1E3A8A" stroke-width="2"/>
+                                </svg>
+                                <div style="margin-top: 0.5rem; font-weight: 600;">Bank Transfer</div>
+                            </div>
+                        </div>
+
+                        <!-- Card Details (shown for credit card) -->
+                        <div id="card-details" style="margin-top: 2rem;">
+                            <div class="form-group">
+                                <label class="form-label" for="card-number">Card Number *</label>
+                                <input type="text" id="card-number" name="card-number" class="form-input"
+                                       placeholder="1234 5678 9012 3456" required>
+                            </div>
+
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <div class="form-group">
+                                    <label class="form-label" for="expiry">Expiry Date *</label>
+                                    <input type="text" id="expiry" name="expiry" class="form-input"
+                                           placeholder="MM/YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="cvv">CVV *</label>
+                                    <input type="text" id="cvv" name="cvv" class="form-input"
+                                           placeholder="123" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dedication (Optional) -->
+                        <div class="form-group" style="margin-top: 2rem;">
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" id="dedication" name="dedication">
+                                <span class="form-label" style="margin: 0;">Dedicate this donation</span>
+                            </label>
+                            <textarea id="dedication-message" name="dedication-message" class="form-textarea"
+                                      placeholder="In honor/memory of..." style="margin-top: 1rem; display: none;"></textarea>
+                        </div>
+
+                        <!-- Trust Badges -->
+                        <div class="trust-badges">
+                            <div class="trust-badge">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    <path d="M9 12l2 2 4-4"></path>
+                                </svg>
+                                <span><strong>Secure</strong> SSL Encryption</span>
+                            </div>
+                            <div class="trust-badge">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span><strong>98%</strong> to Programs</span>
+                            </div>
+                            <div class="trust-badge">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                <span><strong>Tax</strong> Deductible</span>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary btn-large btn-block" style="margin-top: 2rem; font-size: 1.25rem;">
+                            Complete Donation
+                        </button>
+
+                        <p style="text-align: center; margin-top: 1rem; color: #64748B; font-size: 0.875rem;">
+                            Your donation is secure and tax-deductible. You will receive a receipt via email.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Ways to Give -->
+        <section class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Other Options</span>
+                    <h2 class="section-title">Other Ways to Support</h2>
+                </div>
+
+                <div class="grid grid-cols-3">
+                    <div class="card" style="text-align: center;">
+                        <svg width="64" height="64" viewBox="0 0 64 64" style="margin: 0 auto 1rem;">
+                            <circle cx="32" cy="32" r="28" fill="none" stroke="#06B6D4" stroke-width="3"/>
+                            <path d="M 32 16 L 28 32 L 32 40 L 36 32 Z" fill="#06B6D4"/>
+                        </svg>
+                        <h3>Legacy Giving</h3>
+                        <p style="color: #64748B; margin-bottom: 1.5rem;">
+                            Include Bel Gits Foundation in your will and create a lasting legacy of compassion.
+                        </p>
+                        <a href="contact.html" style="color: #1E3A8A; font-weight: 600;">Learn More →</a>
+                    </div>
+
+                    <div class="card" style="text-align: center;">
+                        <svg width="64" height="64" viewBox="0 0 64 64" style="margin: 0 auto 1rem;">
+                            <circle cx="20" cy="24" r="8" fill="none" stroke="#06B6D4" stroke-width="3"/>
+                            <circle cx="44" cy="24" r="8" fill="none" stroke="#06B6D4" stroke-width="3"/>
+                            <path d="M 12 44 Q 12 36 20 36 Q 28 36 28 44" fill="none" stroke="#06B6D4" stroke-width="3"/>
+                            <path d="M 36 44 Q 36 36 44 36 Q 52 36 52 44" fill="none" stroke="#06B6D4" stroke-width="3"/>
+                        </svg>
+                        <h3>Corporate Partnership</h3>
+                        <p style="color: #64748B; margin-bottom: 1.5rem;">
+                            Partner with us through corporate social responsibility programs and employee matching.
+                        </p>
+                        <a href="partner.html" style="color: #1E3A8A; font-weight: 600;">Partner With Us →</a>
+                    </div>
+
+                    <div class="card" style="text-align: center;">
+                        <svg width="64" height="64" viewBox="0 0 64 64" style="margin: 0 auto 1rem;">
+                            <path d="M 32 12 L 20 24 L 32 32 L 44 24 Z" fill="none" stroke="#06B6D4" stroke-width="3"/>
+                            <path d="M 20 24 L 20 40 L 32 48 L 44 40 L 44 24" fill="none" stroke="#06B6D4" stroke-width="3"/>
+                        </svg>
+                        <h3>Stock & Securities</h3>
+                        <p style="color: #64748B; margin-bottom: 1.5rem;">
+                            Donate appreciated stocks and securities for potential tax advantages.
+                        </p>
+                        <a href="contact.html" style="color: #1E3A8A; font-weight: 600;">Get Details →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="programs-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">FAQ</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <div style="background: white; border: 2px solid #E5E7EB; border-radius: 12px; padding: 2rem; margin-bottom: 1rem;">
+                        <h4 style="color: #1E3A8A; margin-bottom: 1rem;">Is my donation tax-deductible?</h4>
+                        <p style="color: #64748B; margin: 0;">
+                            Yes! Bel Gits Foundation is a registered 501(c)(3) nonprofit organization. All donations are tax-deductible
+                            to the fullest extent allowed by law. You will receive a receipt for tax purposes.
+                        </p>
+                    </div>
+
+                    <div style="background: white; border: 2px solid #E5E7EB; border-radius: 12px; padding: 2rem; margin-bottom: 1rem;">
+                        <h4 style="color: #1E3A8A; margin-bottom: 1rem;">How much of my donation goes to programs?</h4>
+                        <p style="color: #64748B; margin: 0;">
+                            98% of every dollar you donate goes directly to our programs. Only 2% covers essential administrative costs.
+                            We're proud of our efficiency and transparency.
+                        </p>
+                    </div>
+
+                    <div style="background: white; border: 2px solid #E5E7EB; border-radius: 12px; padding: 2rem; margin-bottom: 1rem;">
+                        <h4 style="color: #1E3A8A; margin-bottom: 1rem;">Can I cancel my monthly donation?</h4>
+                        <p style="color: #64748B; margin: 0;">
+                            Yes, you can modify or cancel your monthly donation at any time by contacting us at info@belgits.org
+                            or calling +1 (234) 567-890.
+                        </p>
+                    </div>
+
+                    <div style="background: white; border: 2px solid #E5E7EB; border-radius: 12px; padding: 2rem;">
+                        <h4 style="color: #1E3A8A; margin-bottom: 1rem;">Will I receive updates on how my donation is used?</h4>
+                        <p style="color: #64748B; margin: 0;">
+                            Absolutely! We'll send you regular updates via email showing the impact of your donation, including stories
+                            from beneficiaries and detailed program reports.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Bel Gits Foundation</h4>
+                    <p style="color: #D1D5DB; line-height: 1.8;">
+                        Providing hope, dignity, and sustainable support to communities in crisis worldwide.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="reports.html">Transparency</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Get Involved</h4>
+                    <ul class="footer-links">
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="partner.html">Partner</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <p style="color: #D1D5DB;">
+                        Email: <a href="mailto:info@belgits.org">info@belgits.org</a><br>
+                        Phone: +1 (234) 567-890
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bel Gits Foundation. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bel-gits.js"></script>
+    <script>
+        // Dedication checkbox toggle
+        document.getElementById('dedication').addEventListener('change', function() {
+            document.getElementById('dedication-message').style.display = this.checked ? 'block' : 'none';
+        });
+    </script>
+</body>
+</html>
